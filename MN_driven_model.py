@@ -45,8 +45,8 @@ $ normalized_FL_force_list: Time-histories of MU FL scaling factor (Force-Length
 ### AVAILABLE EXPERIMENTAL DATASETS OF INPUT SPIKE TRAINS (to uncomment)
 # test = 'S1_30_256' #30% MVC - 256 electrodes
 # test = 'S1_30_64L'
-# test = 'S1_30_36L'
-test = 'S1_50_256'
+test = 'S1_30_36L'
+# test = 'S1_50_256'
 # test = 'S1_50_64L'
 
 ### TYPE OF NEURAL INPUTS (experimental or reconstructed)
@@ -62,11 +62,11 @@ delay ='y'
 # delay = 'n'
 
 ### Requires storing the histories of APs, free Ca, and CaTn?
-want_all_intermediary_data = 'n'
+want_all_intermediary_data = 'y'
 
 ### Saving the simulations?
 # save = 'y'
-save='n'
+save='y'
 
 
 
@@ -82,8 +82,8 @@ save='n'
 
 #------------------------------------------------------------------------------
 
-from IPython import get_ipython;   
-get_ipython().magic('reset -sf')
+# from IPython import get_ipython;   
+# get_ipython().magic('reset -sf')
 import sys
 sys.path.insert(0,'Modules/')
 from pathlib import Path

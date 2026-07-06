@@ -14,8 +14,8 @@ Figures 7A-D: distributions across the MU samples of MU active states, FMU, and 
 
 import warnings
 warnings.filterwarnings("ignore")
-from IPython import get_ipython;   
-get_ipython().magic('reset -sf')
+# from IPython import get_ipython;   
+# get_ipython().magic('reset -sf')
 import sys
 sys.path.insert(0,'Modules')
 import numpy as np
